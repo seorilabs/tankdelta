@@ -64,6 +64,7 @@
   "retry": "Réessayer",
   "saveError": "Échec de l’enregistrement. Vos données saisies sont conservées. Réessayez.",
   "linkError": "Impossible d’ouvrir. Réessayez.",
-  "deleteAll": "Supprimer toutes les données locales",
-  "deleteAllPrompt": "Tous les enregistrements stockés sur cet appareil seront effacés définitivement."
+  "deleteAll": "Supprimer tous les enregistrements d’aquarium",
+  "deleteAllPrompt": "Tous les enregistrements stockés sur cet appareil seront effacés définitivement.",
+  "deleteError": "Impossible de supprimer les enregistrements. Réessayez."
 }

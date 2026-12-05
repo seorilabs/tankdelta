@@ -64,6 +64,7 @@
   "retry": "Riprova",
   "saveError": "Salvataggio non riuscito. I dati inseriti sono ancora qui. Riprova.",
   "linkError": "Impossibile aprire. Riprova.",
-  "deleteAll": "Elimina tutti i dati locali",
-  "deleteAllPrompt": "Tutti i record salvati su questo dispositivo verranno cancellati definitivamente."
+  "deleteAll": "Elimina tutti i registri degli acquari",
+  "deleteAllPrompt": "Tutti i record salvati su questo dispositivo verranno cancellati definitivamente.",
+  "deleteError": "Impossibile eliminare i registri. Riprova."
 }

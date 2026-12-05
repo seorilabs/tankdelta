@@ -64,6 +64,7 @@
   "retry": "Coba lagi",
   "saveError": "Tidak dapat menyimpan. Isian masih tersedia. Coba lagi.",
   "linkError": "Tidak dapat dibuka. Coba lagi.",
-  "deleteAll": "Hapus semua data lokal",
-  "deleteAllPrompt": "Semua catatan yang tersimpan di perangkat ini akan dihapus permanen."
+  "deleteAll": "Hapus semua catatan akuarium",
+  "deleteAllPrompt": "Semua catatan yang tersimpan di perangkat ini akan dihapus permanen.",
+  "deleteError": "Catatan tidak dapat dihapus. Coba lagi."
 }

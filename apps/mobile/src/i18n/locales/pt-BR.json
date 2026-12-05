@@ -64,6 +64,7 @@
   "retry": "Tentar novamente",
   "saveError": "Não foi possível salvar. Os dados digitados foram mantidos. Tente novamente.",
   "linkError": "Não foi possível abrir. Tente novamente.",
-  "deleteAll": "Apagar todos os dados locais",
-  "deleteAllPrompt": "Todos os registros salvos neste dispositivo serão removidos permanentemente."
+  "deleteAll": "Excluir todos os registros de aquários",
+  "deleteAllPrompt": "Todos os registros salvos neste dispositivo serão removidos permanentemente.",
+  "deleteError": "Não foi possível excluir os registros. Tente novamente."
 }

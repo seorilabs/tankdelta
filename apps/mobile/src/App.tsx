@@ -52,9 +52,14 @@ function Action({ label, onPress, colors, primary = false, disabled = false, sel
   label: string; onPress: () => void; colors: Palette; primary?: boolean; disabled?: boolean; selected?: boolean;
 }) {
   const highlighted = primary || selected === true;
+  const webSelection = Platform.OS === "web" && selected !== undefined
+    ? { "aria-pressed": selected }
+    : {};
   return (
     <Pressable
-      accessibilityRole="button" accessibilityState={{ disabled, selected }}
+      {...webSelection}
+      accessibilityRole="button"
+      accessibilityState={{ disabled, selected: Platform.OS === "web" ? undefined : selected }}
       disabled={disabled} onPress={onPress}
       style={({ pressed }) => [
         styles.action,
@@ -340,13 +345,19 @@ function Workspace({ restart }: { restart: () => void }) {
     setBusy(true);
     setMessage(null);
     try {
-      await runtime.storage.deleteKey(JOURNAL_KEY);
+      const empty = initialJournal();
+      const next = journal ? { ...empty, unit: journal.unit, locale: journal.locale } : empty;
+      if (journal) {
+        await runtime.storage.setString(JOURNAL_KEY, JSON.stringify(next));
+      } else {
+        await runtime.storage.deleteKey(JOURNAL_KEY);
+      }
       setLoadFailed(false);
-      setJournal(initialJournal());
+      setJournal(next);
       setPage({ kind: "home" });
       setConfirm(false);
     } catch {
-      setMessage("saveError");
+      setMessage("deleteError");
     } finally {
       saving.current = false;
       setBusy(false);

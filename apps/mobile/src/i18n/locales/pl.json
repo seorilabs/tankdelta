@@ -64,6 +64,7 @@
   "retry": "Spróbuj ponownie",
   "saveError": "Nie można zapisać. Wpisane dane nie zostały utracone. Spróbuj ponownie.",
   "linkError": "Nie można otworzyć. Spróbuj ponownie.",
-  "deleteAll": "Usuń wszystkie dane lokalne",
-  "deleteAllPrompt": "Wszystkie dane zapisane na tym urządzeniu zostaną trwale usunięte."
+  "deleteAll": "Usuń wszystkie wpisy akwariów",
+  "deleteAllPrompt": "Wszystkie dane zapisane na tym urządzeniu zostaną trwale usunięte.",
+  "deleteError": "Nie można usunąć wpisów. Spróbuj ponownie."
 }

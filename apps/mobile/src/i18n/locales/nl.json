@@ -64,6 +64,7 @@
   "retry": "Opnieuw proberen",
   "saveError": "Opslaan is mislukt. Je invoer staat er nog. Probeer het opnieuw.",
   "linkError": "Openen is mislukt. Probeer het opnieuw.",
-  "deleteAll": "Alle lokale gegevens verwijderen",
-  "deleteAllPrompt": "Alle op dit apparaat opgeslagen gegevens worden permanent gewist."
+  "deleteAll": "Alle aquariumgegevens verwijderen",
+  "deleteAllPrompt": "Alle op dit apparaat opgeslagen gegevens worden permanent gewist.",
+  "deleteError": "De gegevens konden niet worden verwijderd. Probeer het opnieuw."
 }

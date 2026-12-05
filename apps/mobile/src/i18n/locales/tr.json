@@ -64,6 +64,7 @@
   "retry": "Tekrar dene",
   "saveError": "Kaydedilemedi. Girdiğiniz değerler korunuyor. Tekrar deneyin.",
   "linkError": "Açılamadı. Tekrar deneyin.",
-  "deleteAll": "Tüm yerel verileri sil",
-  "deleteAllPrompt": "Bu cihazda kayıtlı tüm veriler kalıcı olarak silinecek."
+  "deleteAll": "Tüm akvaryum kayıtlarını sil",
+  "deleteAllPrompt": "Bu cihazda kayıtlı tüm veriler kalıcı olarak silinecek.",
+  "deleteError": "Kayıtlar silinemedi. Tekrar deneyin."
 }

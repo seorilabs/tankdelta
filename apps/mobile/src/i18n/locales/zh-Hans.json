@@ -64,6 +64,7 @@
   "retry": "重试",
   "saveError": "无法保存。输入内容已保留，请重试。",
   "linkError": "无法打开，请重试。",
-  "deleteAll": "删除所有本地数据",
-  "deleteAllPrompt": "此设备上保存的所有记录将被永久清除。"
+  "deleteAll": "删除所有鱼缸记录",
+  "deleteAllPrompt": "此设备上保存的所有记录将被永久清除。",
+  "deleteError": "无法删除记录，请重试。"
 }

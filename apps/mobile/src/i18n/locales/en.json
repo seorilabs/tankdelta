@@ -64,6 +64,7 @@
   "retry": "Retry",
   "saveError": "Could not save. Your input is still here. Try again.",
   "linkError": "Could not open. Try again.",
-  "deleteAll": "Delete all local data",
-  "deleteAllPrompt": "This permanently erases all records stored on this device."
+  "deleteAll": "Delete all aquarium records",
+  "deleteAllPrompt": "This permanently erases all records stored on this device.",
+  "deleteError": "Could not delete records. Try again."
 }

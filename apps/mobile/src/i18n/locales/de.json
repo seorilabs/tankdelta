@@ -64,6 +64,7 @@
   "retry": "Erneut versuchen",
   "saveError": "Speichern fehlgeschlagen. Deine Eingaben sind noch da. Versuche es erneut.",
   "linkError": "Öffnen fehlgeschlagen. Versuche es erneut.",
-  "deleteAll": "Alle lokalen Daten löschen",
-  "deleteAllPrompt": "Alle auf diesem Gerät gespeicherten Einträge werden dauerhaft entfernt."
+  "deleteAll": "Alle Aquarieneinträge löschen",
+  "deleteAllPrompt": "Alle auf diesem Gerät gespeicherten Einträge werden dauerhaft entfernt.",
+  "deleteError": "Die Einträge konnten nicht gelöscht werden. Versuche es erneut."
 }
