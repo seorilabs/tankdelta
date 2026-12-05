@@ -1,0 +1,48 @@
+{
+  "out_dir": "play-store",
+  "background": "#eef6f4",
+  "items": [
+    {
+      "id": "play-icon",
+      "kind": "icon",
+      "path": "assets/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "transparent": true
+    },
+    {
+      "id": "feature-graphic",
+      "kind": "feature-graphic",
+      "path": "assets/feature-graphic.png",
+      "width": 1024,
+      "height": 500
+    },
+    {
+      "id": "result",
+      "kind": "phone",
+      "path": "screenshots/phone/result.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "entry",
+      "kind": "phone",
+      "path": "screenshots/phone/entry.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "history",
+      "kind": "phone",
+      "path": "screenshots/phone/history.png",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "rules": [
+    {
+      "kind": "phone",
+      "min": 2
+    }
+  ]
+}

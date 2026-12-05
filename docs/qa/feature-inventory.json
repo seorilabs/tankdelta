@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "features": [
+    {"id": "tank-profile-and-units", "core": true, "paths": ["apps/mobile/src/App.tsx", "apps/mobile/src/formatting.ts"]},
+    {"id": "nitrate-dilution-and-range-comparison", "core": true, "paths": ["packages/product-core/src/tankdelta.ts", "apps/mobile/src/formatting.ts"]},
+    {"id": "change-session-and-history", "core": true, "paths": ["apps/mobile/src/App.tsx", "packages/product-core/src/tankdelta.ts"]},
+    {"id": "native-sqlite-and-recovery", "core": true, "foundation": true, "paths": ["apps/mobile/src/platform/runtime.native.tsx", "apps/mobile/src/App.tsx"]},
+    {"id": "startup-and-localization", "core": true, "foundation": true, "paths": ["apps/mobile/app.config.ts", "apps/mobile/assets/**", "apps/mobile/src/i18n/**"]},
+    {"id": "admob-consent-and-history-banner", "core": false, "foundation": true, "paths": ["apps/mobile/src/platform/runtime.native.tsx", "apps/mobile/src/App.tsx", "apps/mobile/app.config.ts"]}
+  ]
+}

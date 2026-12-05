@@ -1,5 +1,5 @@
 {
-  "name": "seorilabs-starter-template-ad-app",
+  "name": "tankdelta",
   "version": "0.1.0",
   "private": true,
   "description": "Seorilabs public React Native (Expo) starter template for offline-first AdMob ad-supported apps (Zero-Firebase default, Google Play first, iOS ready).",
