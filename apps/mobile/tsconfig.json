@@ -4,6 +4,7 @@
     "module": "ESNext",
     "jsx": "react-native",
     "noEmit": true,
+    "moduleSuffixes": [".native", ""],
     "paths": {
       "@seorilabs/product-core": ["../../packages/product-core/src/index.ts"]
     }

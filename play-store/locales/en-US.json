@@ -1,5 +1,5 @@
 {
-  "title": "AdApp Starter (<= 30 chars)",
-  "shortDescription": "Offline-first utility with zero account required. (<= 80 chars)",
-  "fullDescription": "Replace with product-specific, honest ASO copy in English (<= 4000 chars).\n\n- Works 100% offline with local storage\n- No account or forced subscription\n- Local JSON backup and instant data deletion"
+  "title": "TankDelta: Aquarium Changes",
+  "shortDescription": "Compare expected and measured nitrate after aquarium water changes.",
+  "fullDescription": "Record a freshwater aquarium’s actual water volume, nitrate before a water change, and nitrate in the replacement water. Enter the measured result after the change to compare it with the dilution estimate. Save individual readings or test strip ranges, and revisit local history for each aquarium. The calculation and journal work offline."
 }

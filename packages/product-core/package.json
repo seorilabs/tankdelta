@@ -9,7 +9,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@seorilabs/app-core": "^0.1.0"
+    "@seorilabs/app-core": "^0.1.4"
   },
   "scripts": {
     "test": "vitest run",

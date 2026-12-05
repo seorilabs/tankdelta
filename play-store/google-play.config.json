@@ -1,0 +1,89 @@
+{
+  "developerAccountRole": "legacy_personal_ad_portfolio",
+  "expectedDeveloperAccountId": "5547060480954653351",
+  "packageName": "com.seorilabs.tankdelta",
+  "appType": "app",
+  "freeOrPaid": "free",
+  "defaultLanguage": "en-US",
+  "contactEmail": "cs@seorilabs.com",
+  "contactWebsite": "https://www.seorilabs.com",
+  "privacyPolicyUrl": "https://www.seorilabs.com/en/privacy/",
+  "monetization": {
+    "playBilling": false,
+    "ads": true,
+    "adNetwork": "Google AdMob",
+    "umpConsent": true
+  },
+  "release": {
+    "track": "internal",
+    "artifact": "apps/mobile/android/app/build/outputs/bundle/release/app-release.aab"
+  },
+  "storeListing": {
+    "appName": {
+      "en-US": "TankDelta: Aquarium Changes",
+      "ko-KR": "TankDelta: 어항 환수",
+      "ja-JP": "TankDelta：水槽の換水",
+      "de-DE": "TankDelta: Wasserwechsel",
+      "fr-FR": "TankDelta : Changement d’eau",
+      "es-ES": "TankDelta: Cambio de agua",
+      "pt-BR": "TankDelta: Troca de água",
+      "it-IT": "TankDelta: Cambio d’acqua",
+      "nl-NL": "TankDelta: Water verversen",
+      "pl-PL": "TankDelta: Podmiana wody",
+      "tr-TR": "TankDelta: Su Değişimi",
+      "id": "TankDelta: Pergantian Air",
+      "vi": "TankDelta: Thay Nước Bể Cá",
+      "zh-CN": "TankDelta：鱼缸换水",
+      "zh-TW": "TankDelta：魚缸換水"
+    },
+    "shortDescription": {
+      "en-US": "Compare expected and measured nitrate after aquarium water changes.",
+      "ko-KR": "어항 환수 후 질산염 예상값과 실측값을 같은 화면에서 비교하세요.",
+      "ja-JP": "水槽の換水後の硝酸塩を予測し、実測値と比較できます。",
+      "de-DE": "Nitrat nach dem Wasserwechsel schätzen und mit dem Messwert vergleichen.",
+      "fr-FR": "Estimez les nitrates après un changement d’eau et comparez avec la mesure.",
+      "es-ES": "Estima el nitrato tras un cambio de agua y compáralo con la medición.",
+      "pt-BR": "Estime o nitrato após a troca de água e compare com a medição.",
+      "it-IT": "Calcola i nitrati dopo il cambio d’acqua e confrontali con la misura.",
+      "nl-NL": "Schat nitraat na het verversen en vergelijk met de gemeten waarde.",
+      "pl-PL": "Oszacuj azotany po podmianie wody i porównaj z pomiarem.",
+      "tr-TR": "Su değişimi sonrası nitratı tahmin edin ve ölçülen değerle karşılaştırın.",
+      "id": "Perkirakan nitrat setelah ganti air dan bandingkan dengan hasil pengukuran.",
+      "vi": "Ước tính nitrat sau khi thay nước và so sánh với số đo thực tế.",
+      "zh-CN": "估算鱼缸换水后的硝酸盐，并与实测值比较。",
+      "zh-TW": "估算魚缸換水後的硝酸鹽，並與實測值比較。"
+    },
+    "fullDescription": {
+      "en-US": "Record a freshwater aquarium’s actual water volume, nitrate before a water change, and nitrate in the replacement water. Enter the measured result after the change to compare it with the dilution estimate. Save individual readings or test strip ranges, and revisit local history for each aquarium. The calculation and journal work offline.",
+      "ko-KR": "담수 어항의 실제 물 용량과 환수 전 질산염, 교체용 물의 질산염을 입력하세요. 환수 후 다시 잰 값과 희석 예상값을 비교할 수 있습니다. 단일 수치와 시험지 범위를 저장하고 어항별 환수 이력을 다시 확인하세요. 계산과 기록은 오프라인으로 작동합니다.",
+      "ja-JP": "淡水水槽の実際の水量、換水前と交換用の水の硝酸塩を記録します。換水後の実測値を入力して希釈の予測値と比較できます。単一の測定値や試験紙の範囲を保存し、水槽別に履歴を確認できます。計算と記録はオフラインで動作します。",
+      "de-DE": "Erfasse das Wasservolumen im Süßwasseraquarium sowie den Nitratwert vor dem Wasserwechsel und im Wechselwasser. Vergleiche die Verdünnungsschätzung mit der Messung nach dem Wechsel. Speichere Einzelmesswerte oder Teststreifenbereiche im Verlauf des jeweiligen Aquariums. Berechnung und Speicherung funktionieren offline.",
+      "fr-FR": "Notez le volume réel d’eau douce, les nitrates avant le changement et ceux de l’eau de remplacement. Comparez la mesure après le changement avec l’estimation de dilution. Enregistrez une valeur ou un intervalle de bandelette et consultez l’historique de chaque aquarium. Le calcul et le journal fonctionnent hors ligne.",
+      "es-ES": "Registra el volumen real del acuario de agua dulce, el nitrato antes del cambio y el de la reposición. Compara la medición posterior con la estimación de dilución. Guarda valores únicos o intervalos de tiras reactivas y consulta el historial de cada acuario. El cálculo y el registro funcionan sin conexión.",
+      "pt-BR": "Informe o volume real do aquário de água doce e meça o nitrato antes da troca e na água de reposição. Compare a medição posterior com a estimativa de diluição. Salve valores únicos ou faixas de fita reagente no histórico de cada aquário. O cálculo e o registro funcionam offline.",
+      "it-IT": "Registra il volume effettivo dell’acquario d’acqua dolce, i nitrati prima del cambio e quelli nell’acqua di ricambio. Confronta la misura successiva con la stima di diluizione. Conserva valori singoli o intervalli delle strisce e rivedi lo storico di ogni acquario. Calcolo e diario funzionano offline.",
+      "nl-NL": "Voer het werkelijke watervolume van het zoetwateraquarium in, met nitraatwaarden van vóór de verversing en van het ververswater. Vergelijk de meting na de verversing met de verdunningsschatting. Bewaar meetwaarden of teststripbereiken in de geschiedenis per aquarium. Berekenen en opslaan kan offline.",
+      "pl-PL": "Wpisz rzeczywistą objętość wody w akwarium słodkowodnym, azotany przed podmianą i w dolewanej wodzie. Porównaj pomiar po podmianie z prognozą rozcieńczenia. Zapisuj pojedyncze odczyty lub zakresy z pasków i sprawdzaj historię każdego akwarium. Obliczenia i zapisy działają offline.",
+      "tr-TR": "Tatlı su akvaryumunun su hacmini, değişim öncesi nitratı ve yeni sudaki nitratı kaydedin. Değişim sonrası ölçümü seyrelme tahminiyle karşılaştırın. Tek değerleri veya test şeridi aralıklarını her akvaryumun geçmişine kaydedin. Hesaplama ve kayıt çevrimdışı çalışır.",
+      "id": "Catat volume air sebenarnya di akuarium air tawar dan kadar nitrat sebelum pergantian serta di air pengganti. Bandingkan pengukuran sesudah pergantian dengan perkiraan pengenceran. Simpan satu nilai atau rentang strip uji, lalu lihat riwayat tiap akuarium. Perhitungan dan pencatatan bisa dilakukan offline.",
+      "vi": "Nhập thể tích thực tế của bể cá nước ngọt, nitrat trước khi thay nước và nitrat trong nước thay vào. So sánh số đo sau khi thay với ước tính pha loãng. Lưu giá trị đơn lẻ hoặc khoảng đọc từ que thử và xem lịch sử từng bể. Tính toán và lưu bản ghi đều hoạt động ngoại tuyến.",
+      "zh-CN": "记录淡水鱼缸的实际水量、换水前的硝酸盐和新水的硝酸盐。换水后输入实测值，与稀释估算值比较。保存单个读数或试纸范围，并按鱼缸查看换水历史。计算和记录支持离线使用。",
+      "zh-TW": "記錄淡水魚缸的實際水量、換水前的硝酸鹽和新水的硝酸鹽。換水後輸入實測值，與稀釋估算值比較。儲存單一讀數或試紙範圍，並依魚缸查看換水歷程。計算和記錄支援離線使用。"
+    }
+  },
+  "assets": {
+    "playIcon": "play-store/assets/icon-512.png",
+    "featureGraphic": "play-store/assets/feature-graphic.png",
+    "phoneScreenshots": [
+      "play-store/screenshots/phone/result.png",
+      "play-store/screenshots/phone/entry.png",
+      "play-store/screenshots/phone/history.png"
+    ]
+  },
+  "contentDeclarations": {
+    "ads": "yes",
+    "dataSafety": "Google Mobile Ads SDK disclosure pending Play Console readback",
+    "contentRating": "IARC questionnaire pending Play Console readback",
+    "targetAudience": "18+"
+  }
+}

@@ -1,10 +1,7 @@
-# 제품 기획서 (Product Spec)
+# TankDelta 제품 기획
 
-- 앱 식별자(slug): `확정 필요`
-- 영문 앱 이름 (기본): `확정 필요`
-- 한글 앱 이름: `확정 필요`
-- 핵심 해결 과제(Core Job): `확정 필요`
-- 타깃 ASO 영어 키워드 3개: `확정 필요`
-- 운영 지속성(OPS): 오프라인 우선, 외부 API 의존 없음, 월 수작업 데이터 갱신 0건
-- 대체 수단 대비 우위: `확정 필요`
-- 독립성 확인(기존 사내 앱과 겹치지 않는 도메인·UI·데이터 구조): `확정 필요`
+TankDelta는 담수 어항의 환수 후 질산염을 예상하고, 실제 측정값과 비교하는 오프라인 도구다. 세 수치와 교체량을 한 회차에 저장한다. 대상 키워드는 `aquarium water change`, `nitrate calculator`, `aquarium water test`다.
+
+- 제품 식별자 `tankdelta`, Android 패키지 `com.seorilabs.tankdelta`
+- Google Play 무료 배포, 이력 배너 광고, 앱 및 등록정보 15개 언어
+- [승인 설계](../design/2026-12-05-tankdelta-v1/design.md) 및 [구현·출시 이슈](https://github.com/seorilabs/tankdelta/issues/1)

@@ -1,9 +1,7 @@
-# Google Play 출시 원장
+# TankDelta Google Play 출시
 
-- 소유 개발자 계정: `Seolee Apps` (`wellknowngeek@gmail.com`, ID `5547060480954653351`)
-- 패키지명: `확정 필요`
-- 수익화: 무료 배포, Play Billing 없음, AdMob 광고 있음(`ads: true`)
-- 개인정보처리방침 URL: `https://www.seorilabs.com/privacy/` (앱 전용 정책이 필요하면 `/apps/<slug>/privacy/` 배포 후 HTTP 200 확인)
-- 연락처 이메일: `cs@seorilabs.com`
-- 데이터 안전(Data Safety): 계정 수집 없음, 온디바이스 로컬 저장 + 전체 삭제 경로 제공, Google Mobile Ads SDK의 기기·광고 ID·진단 정보 수집/공유 신고
-- 자동 업로드: `.github/workflows/deploy-google-play.yml` (`ubuntu-latest` + WIF keyless + `scripts/prepare-native.mjs`)
+- 개발자 계정 `Seori Apps`, 개인 개발자 ID `5547060480954653351`
+- 패키지 `com.seorilabs.tankdelta`, 도구 카테고리, 무료 및 Google AdMob 광고
+- [개인정보 처리방침](https://www.seorilabs.com/en/privacy/), 지원 `cs@seorilabs.com`
+- 어항과 질산염 기록은 기기에 저장한다. Google Mobile Ads SDK의 자동 수집과 공유는 실제 SDK와 Play Console 신고에서 대조한다. 계정 가입을 제공하지 않는다.
+- [등록 원본](../../play-store/google-play.config.json), [승인 테스트 계획](../design/2026-12-05-tankdelta-v1/test-plan.json)
