@@ -246,7 +246,10 @@ function ComparisonChart({ session, t, colors, locale }: {
   const scale = Math.max(100, Math.ceil(Math.max(...rows.map(({ value }) => value?.high ?? 0)) / 500) * 500);
   const comparison = prediction && session.after ? compareReadings(prediction, session.after) : null;
   const delta = comparison?.delta;
-  const deltaText = typeof delta === "number" ? numberText(Math.abs(delta / 100), locale) : null;
+  const deltaValue = typeof delta === "number" ? Math.abs(delta / 100) : null;
+  const deltaText = deltaValue !== null && deltaValue > 0 && deltaValue < 0.01
+    ? `<${numberText(0.01, locale)}`
+    : deltaValue === null ? null : numberText(deltaValue, locale);
   const summary = comparison?.kind === "overlap" && delta === 0 ? t("equal")
     : comparison && deltaText !== null ? t(comparison.kind === "above" ? "deltaAbove" : "deltaBelow", { value: deltaText })
     : comparison ? t(comparison.kind) : null;
