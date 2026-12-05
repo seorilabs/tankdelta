@@ -63,5 +63,7 @@
   "loadError": "Impossibile caricare i dati. Riprova.",
   "retry": "Riprova",
   "saveError": "Salvataggio non riuscito. I dati inseriti sono ancora qui. Riprova.",
-  "linkError": "Impossibile aprire. Riprova."
+  "linkError": "Impossibile aprire. Riprova.",
+  "deleteAll": "Elimina tutti i dati locali",
+  "deleteAllPrompt": "Tutti i record salvati su questo dispositivo verranno cancellati definitivamente."
 }

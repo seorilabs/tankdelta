@@ -63,5 +63,7 @@
   "loadError": "Impossible de charger les données. Réessayez.",
   "retry": "Réessayer",
   "saveError": "Échec de l’enregistrement. Vos données saisies sont conservées. Réessayez.",
-  "linkError": "Impossible d’ouvrir. Réessayez."
+  "linkError": "Impossible d’ouvrir. Réessayez.",
+  "deleteAll": "Supprimer toutes les données locales",
+  "deleteAllPrompt": "Tous les enregistrements stockés sur cet appareil seront effacés définitivement."
 }

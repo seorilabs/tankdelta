@@ -63,5 +63,7 @@
   "loadError": "無法載入記錄，請再試一次。",
   "retry": "重試",
   "saveError": "無法儲存。已保留輸入內容，請再試一次。",
-  "linkError": "無法開啟，請再試一次。"
+  "linkError": "無法開啟，請再試一次。",
+  "deleteAll": "刪除所有本機資料",
+  "deleteAllPrompt": "此裝置上儲存的所有記錄將被永久清除。"
 }

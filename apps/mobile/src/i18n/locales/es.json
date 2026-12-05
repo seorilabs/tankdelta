@@ -63,5 +63,7 @@
   "loadError": "No se pudieron cargar los registros. Vuelve a intentarlo.",
   "retry": "Reintentar",
   "saveError": "No se pudo guardar. Los datos siguen aquí. Vuelve a intentarlo.",
-  "linkError": "No se pudo abrir. Vuelve a intentarlo."
+  "linkError": "No se pudo abrir. Vuelve a intentarlo.",
+  "deleteAll": "Eliminar todos los datos locales",
+  "deleteAllPrompt": "Se borrarán permanentemente todos los registros de este dispositivo."
 }

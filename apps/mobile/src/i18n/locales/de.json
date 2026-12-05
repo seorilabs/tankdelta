@@ -63,5 +63,7 @@
   "loadError": "Die Einträge konnten nicht geladen werden. Versuche es erneut.",
   "retry": "Erneut versuchen",
   "saveError": "Speichern fehlgeschlagen. Deine Eingaben sind noch da. Versuche es erneut.",
-  "linkError": "Öffnen fehlgeschlagen. Versuche es erneut."
+  "linkError": "Öffnen fehlgeschlagen. Versuche es erneut.",
+  "deleteAll": "Alle lokalen Daten löschen",
+  "deleteAllPrompt": "Alle auf diesem Gerät gespeicherten Einträge werden dauerhaft entfernt."
 }

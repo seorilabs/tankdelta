@@ -63,5 +63,7 @@
   "loadError": "Kayıtlar yüklenemedi. Tekrar deneyin.",
   "retry": "Tekrar dene",
   "saveError": "Kaydedilemedi. Girdiğiniz değerler korunuyor. Tekrar deneyin.",
-  "linkError": "Açılamadı. Tekrar deneyin."
+  "linkError": "Açılamadı. Tekrar deneyin.",
+  "deleteAll": "Tüm yerel verileri sil",
+  "deleteAllPrompt": "Bu cihazda kayıtlı tüm veriler kalıcı olarak silinecek."
 }

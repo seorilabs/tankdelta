@@ -6,7 +6,7 @@ import {
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import {
-  compareReadings, completeSession, decodeJournal, estimate, MAX_TANK_VOLUME, MIN_TANK_VOLUME,
+  compareReadings, completeSession, decodeJournal, estimate, initialJournal, MAX_TANK_VOLUME, MIN_TANK_VOLUME,
   saveSession, startSession, validChangeVolume, withTank,
   type ChangeSession, type Journal, type KeyValueStoragePort, type NitrateReading, type SupportedLocale, type Tank,
 } from "@seorilabs/product-core";
@@ -51,16 +51,17 @@ const localeNames: Record<SupportedLocale, string> = {
 function Action({ label, onPress, colors, primary = false, disabled = false, selected }: {
   label: string; onPress: () => void; colors: Palette; primary?: boolean; disabled?: boolean; selected?: boolean;
 }) {
+  const highlighted = primary || selected === true;
   return (
     <Pressable
       accessibilityRole="button" accessibilityState={{ disabled, selected }}
       disabled={disabled} onPress={onPress}
       style={({ pressed }) => [
         styles.action,
-        { backgroundColor: primary ? colors.accent : colors.soft, opacity: pressed || disabled ? 0.65 : 1 },
+        { backgroundColor: highlighted ? colors.accent : colors.soft, opacity: pressed || disabled ? 0.65 : 1 },
       ]}
     >
-      <Text style={[styles.actionText, { color: primary ? colors.onAccent : colors.ink }]}>{label}</Text>
+      <Text style={[styles.actionText, { color: highlighted ? colors.onAccent : colors.ink }]}>{label}</Text>
     </Pressable>
   );
 }
@@ -333,6 +334,40 @@ function Workspace({ restart }: { restart: () => void }) {
     }
   }
 
+  async function clearJournal() {
+    if (saving.current) return;
+    saving.current = true;
+    setBusy(true);
+    setMessage(null);
+    try {
+      await runtime.storage.deleteKey(JOURNAL_KEY);
+      setLoadFailed(false);
+      setJournal(initialJournal());
+      setPage({ kind: "home" });
+      setConfirm(false);
+    } catch {
+      setMessage("saveError");
+    } finally {
+      saving.current = false;
+      setBusy(false);
+    }
+  }
+
+  function clearControls() {
+    if (!confirm) {
+      return <Action label={t("deleteAll")} colors={colors} onPress={() => setConfirm(true)} disabled={busy} />;
+    }
+    return (
+      <>
+        <Text style={{ color: colors.error }} accessibilityLiveRegion="polite">{t("deleteAllPrompt")}</Text>
+        <View style={styles.wrap}>
+          <Action label={t("cancel")} colors={colors} onPress={() => setConfirm(false)} disabled={busy} />
+          <Action label={t("deleteAll")} colors={colors} onPress={() => void clearJournal()} disabled={busy} />
+        </View>
+      </>
+    );
+  }
+
   let content: ReactNode;
   let title = "TankDelta";
   let returnTo: Page = { kind: "home" };
@@ -340,7 +375,8 @@ function Workspace({ restart }: { restart: () => void }) {
     content = loadFailed || runtime.ready ? (
       <>
         <ErrorText message={t("loadError")} colors={colors} />
-        <Action label={t("retry")} colors={colors} onPress={restart} primary />
+        <Action label={t("retry")} colors={colors} onPress={restart} primary disabled={busy} />
+        {clearControls()}
       </>
     ) : <ActivityIndicator color={colors.accent} accessibilityLabel="TankDelta" />;
   } else {
@@ -474,6 +510,7 @@ function Workspace({ restart }: { restart: () => void }) {
             onPress={() => void runtime.openPrivacyOptions().catch(() => setMessage("linkError"))} />}
           <Action label={t("privacy")} colors={colors} onPress={() => openLink(PRIVACY)} />
           <Action label={t("support")} colors={colors} onPress={() => openLink(SUPPORT)} />
+          {clearControls()}
         </>
       );
     }
@@ -526,7 +563,7 @@ const styles = StyleSheet.create({
     alignItems: "center", justifyContent: "center", maxWidth: "100%" },
   actionText: { fontSize: 15, fontWeight: "700", textAlign: "center" },
   chartLabel: { alignItems: "flex-start", justifyContent: "space-between", flexDirection: "row", flexWrap: "wrap", gap: 8 },
-  track: { height: 13, borderRadius: 8, paddingHorizontal: 1, marginRight: 7 },
+  track: { height: 13, borderRadius: 8, marginHorizontal: 5 },
   mark: { minWidth: 2, height: 13, borderWidth: 2, borderRadius: 4, position: "absolute" },
-  dot: { minWidth: 10, borderRadius: 7, marginLeft: -2 },
+  dot: { minWidth: 10, borderRadius: 7, marginLeft: -5 },
 });

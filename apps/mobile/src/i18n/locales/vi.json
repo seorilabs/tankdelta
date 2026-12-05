@@ -63,5 +63,7 @@
   "loadError": "Không thể tải bản ghi. Hãy thử lại.",
   "retry": "Thử lại",
   "saveError": "Không thể lưu. Dữ liệu đã nhập vẫn còn. Hãy thử lại.",
-  "linkError": "Không thể mở. Hãy thử lại."
+  "linkError": "Không thể mở. Hãy thử lại.",
+  "deleteAll": "Xóa toàn bộ dữ liệu cục bộ",
+  "deleteAllPrompt": "Mọi bản ghi lưu trên thiết bị này sẽ bị xóa vĩnh viễn."
 }

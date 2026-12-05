@@ -63,5 +63,7 @@
   "loadError": "Could not load your records. Try opening them again.",
   "retry": "Retry",
   "saveError": "Could not save. Your input is still here. Try again.",
-  "linkError": "Could not open. Try again."
+  "linkError": "Could not open. Try again.",
+  "deleteAll": "Delete all local data",
+  "deleteAllPrompt": "This permanently erases all records stored on this device."
 }
