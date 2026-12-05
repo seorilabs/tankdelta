@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Çevrimdışı günlük araç",
+  "home.primaryAction": "Örnek görevi tamamla",
+  "home.rewardedAction": "Dışa aktarmayı açmak için kısa bir reklam izle",
+  "home.completedCount": "Tamamlanan görevler: {{count}}",
+  "home.bonusUnlocked": "Bu oturum için bonus dışa aktarma açıldı",
+  "home.settingsButton": "Ayarlar"
+}

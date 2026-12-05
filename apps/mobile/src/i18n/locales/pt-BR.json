@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Utilitário diário offline",
+  "home.primaryAction": "Concluir tarefa de exemplo",
+  "home.rewardedAction": "Assistir a um anúncio curto para liberar a exportação",
+  "home.completedCount": "Tarefas concluídas: {{count}}",
+  "home.bonusUnlocked": "Exportação bônus liberada nesta sessão",
+  "home.settingsButton": "Configurações"
+}

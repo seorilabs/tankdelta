@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Strumento quotidiano offline",
+  "home.primaryAction": "Completa attività di esempio",
+  "home.rewardedAction": "Guarda un breve annuncio per sbloccare l'esportazione",
+  "home.completedCount": "Attività completate: {{count}}",
+  "home.bonusUnlocked": "Esportazione bonus sbloccata per questa sessione",
+  "home.settingsButton": "Impostazioni"
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "jsx": "react-native",
+    "noEmit": true,
+    "paths": {
+      "@seorilabs/product-core": ["../../packages/product-core/src/index.ts"]
+    }
+  },
+  "include": ["index.ts", "app.config.ts", "src/**/*.ts", "src/**/*.tsx"]
+}

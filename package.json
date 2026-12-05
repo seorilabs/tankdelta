@@ -1,0 +1,28 @@
+{
+  "name": "seorilabs-starter-template-ad-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Seorilabs public React Native (Expo) starter template for offline-first AdMob ad-supported apps (Zero-Firebase default, Google Play first, iOS ready).",
+  "packageManager": "pnpm@11.3.0",
+  "engines": {
+    "node": ">=24 <27",
+    "pnpm": ">=11 <13"
+  },
+  "scripts": {
+    "check": "pnpm run test:core && pnpm run typecheck && pnpm run check:architecture && pnpm run check:i18n && pnpm run check:public && pnpm run check:docs",
+    "test": "pnpm run check",
+    "test:core": "pnpm --filter @seorilabs/product-core test",
+    "typecheck": "pnpm --filter @seorilabs/product-core typecheck && pnpm --filter @seorilabs/mobile typecheck",
+    "check:architecture": "bash scripts/check_architecture.sh",
+    "check:i18n": "node scripts/check_i18n.mjs",
+    "check:public": "node scripts/check_public_hygiene.mjs",
+    "check:docs": "bash scripts/check_docs.sh",
+    "check:release": "bash scripts/check_release_readiness.sh",
+    "prepare:android": "node scripts/prepare-native.mjs --android",
+    "prepare:ios": "node scripts/prepare-native.mjs --ios",
+    "init:app": "node scripts/init_app.mjs",
+    "mobile:start": "pnpm --filter @seorilabs/mobile start",
+    "mobile:android": "pnpm --filter @seorilabs/mobile android",
+    "mobile:ios": "pnpm --filter @seorilabs/mobile ios"
+  }
+}

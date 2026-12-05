@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp 模板",
+  "app.tagline": "离线优先的日常工具",
+  "home.primaryAction": "完成示例任务",
+  "home.rewardedAction": "观看简短广告解锁导出功能",
+  "home.completedCount": "已完成任务：{{count}}",
+  "home.bonusUnlocked": "本次会话已解锁额外导出功能",
+  "home.settingsButton": "设置"
+}

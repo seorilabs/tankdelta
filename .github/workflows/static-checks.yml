@@ -1,0 +1,29 @@
+# main 정적 품질 게이트 — seorilabs/.github 재사용 워크플로우 호출.
+# public repo는 무료 GitHub-hosted ubuntu-latest에서 실행한다(ARC 금지).
+name: Static Checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: read
+
+concurrency:
+  group: static-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    uses: seorilabs/.github/.github/workflows/rn-static-checks.yml@main
+    with:
+      runs_on: ${{ github.event.repository.private && 'seorilabs-x64' || 'ubuntu-latest' }}
+      package_manager: pnpm
+      pnpm_version: "11.3.0"
+      install_command: "pnpm install --frozen-lockfile"
+      check_command: |
+        pnpm run check

@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Utilidad diaria sin conexión",
+  "home.primaryAction": "Completar tarea de ejemplo",
+  "home.rewardedAction": "Ver un anuncio breve para desbloquear la exportación",
+  "home.completedCount": "Tareas completadas: {{count}}",
+  "home.bonusUnlocked": "Exportación extra desbloqueada en esta sesión",
+  "home.settingsButton": "Ajustes"
+}

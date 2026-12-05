@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Dagelijkse offline tool",
+  "home.primaryAction": "Voorbeeldtaak voltooien",
+  "home.rewardedAction": "Bekijk een korte advertentie om export te ontgrendelen",
+  "home.completedCount": "Voltooide taken: {{count}}",
+  "home.bonusUnlocked": "Bonus-export ontgrendeld voor deze sessie",
+  "home.settingsButton": "Instellingen"
+}

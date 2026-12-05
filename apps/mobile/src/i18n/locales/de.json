@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Offline-fähiges Alltagswerkzeug",
+  "home.primaryAction": "Beispielaufgabe abschließen",
+  "home.rewardedAction": "Kurze Werbung ansehen für Bonus-Export",
+  "home.completedCount": "Abgeschlossene Aufgaben: {{count}}",
+  "home.bonusUnlocked": "Bonus-Export für diese Sitzung freigeschaltet",
+  "home.settingsButton": "Einstellungen"
+}

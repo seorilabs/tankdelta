@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Codzienne narzędzie offline",
+  "home.primaryAction": "Zakończ przykładowe zadanie",
+  "home.rewardedAction": "Obejrzyj krótką reklamę, aby odblokować eksport",
+  "home.completedCount": "Ukończone zadania: {{count}}",
+  "home.bonusUnlocked": "Eksport bonusowy odblokowany w tej sesji",
+  "home.settingsButton": "Ustawienia"
+}

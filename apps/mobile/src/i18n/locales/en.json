@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Offline-first daily utility",
+  "home.primaryAction": "Complete sample task",
+  "home.rewardedAction": "Watch short ad to unlock bonus export",
+  "home.completedCount": "Completed tasks: {{count}}",
+  "home.bonusUnlocked": "Bonus export unlocked for this session",
+  "home.settingsButton": "Settings"
+}

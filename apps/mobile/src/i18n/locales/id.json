@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Alat harian offline",
+  "home.primaryAction": "Selesaikan tugas contoh",
+  "home.rewardedAction": "Tonton iklan singkat untuk membuka ekspor",
+  "home.completedCount": "Tugas selesai: {{count}}",
+  "home.bonusUnlocked": "Ekspor bonus terbuka untuk sesi ini",
+  "home.settingsButton": "Pengaturan"
+}

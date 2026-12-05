@@ -1,0 +1,87 @@
+# Google Play 서명 AAB 빌드 및 업로드 — ubuntu-latest(x64) + WIF keyless.
+# Expo CNG prebuild(scripts/prepare-native.mjs)를 거쳐 Gradle release AAB를 생성한다.
+# Zero-Firebase 기본 구성이라 FIREBASE_ANDROID_GOOGLE_SERVICES_JSON_BASE64는 선택 사항이다.
+name: Deploy Google Play
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "빌드/업로드할 SemVer 태그(예: v1.0.0). 비우면 최신 vX.Y.Z."
+        type: string
+        required: false
+        default: ""
+      package_name:
+        description: "Google Play package ID(Backoffice binding 검증용)"
+        type: string
+        required: false
+        default: ""
+      upload:
+        description: "true면 Google Play track에 업로드(false면 서명 AAB 아티팩트만 생성)"
+        type: boolean
+        default: false
+      track:
+        type: choice
+        options: [internal, production]
+        default: internal
+      release_status:
+        type: choice
+        options: [draft, completed]
+        default: completed
+  workflow_call:
+    inputs:
+      release_tag:
+        type: string
+        required: false
+        default: ""
+      package_name:
+        type: string
+        required: false
+        default: ""
+      upload:
+        type: boolean
+        default: true
+      track:
+        type: string
+        default: internal
+      release_status:
+        type: string
+        default: completed
+    secrets:
+      FIREBASE_ANDROID_GOOGLE_SERVICES_JSON_BASE64:
+        required: false
+      GOOGLE_PLAY_UPLOAD_KEYSTORE_BASE64:
+        required: false
+      GOOGLE_PLAY_UPLOAD_KEYSTORE_PASSWORD:
+        required: false
+      GOOGLE_PLAY_UPLOAD_KEY_PASSWORD:
+        required: false
+
+permissions:
+  contents: read
+  id-token: write
+  packages: read
+
+concurrency:
+  group: google-play-deploy-${{ inputs.release_tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  google-play:
+    uses: seorilabs/.github/.github/workflows/rn-deploy-google-play.yml@main
+    secrets:
+      FIREBASE_ANDROID_GOOGLE_SERVICES_JSON_BASE64: ${{ secrets.FIREBASE_ANDROID_GOOGLE_SERVICES_JSON_BASE64 }}
+      GOOGLE_PLAY_UPLOAD_KEYSTORE_BASE64: ${{ secrets.GOOGLE_PLAY_UPLOAD_KEYSTORE_BASE64 }}
+      GOOGLE_PLAY_UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.GOOGLE_PLAY_UPLOAD_KEYSTORE_PASSWORD }}
+      GOOGLE_PLAY_UPLOAD_KEY_PASSWORD: ${{ secrets.GOOGLE_PLAY_UPLOAD_KEY_PASSWORD }}
+    with:
+      release_tag: ${{ inputs.release_tag }}
+      package_name: ${{ inputs.package_name }}
+      upload: ${{ inputs.upload }}
+      track: ${{ inputs.track }}
+      release_status: ${{ inputs.release_status }}
+      package_manager: pnpm
+      pnpm_version: "11.3.0"
+      java_version: "17"
+      prepare_script: "scripts/prepare-native.mjs"
+      firebase_restore_script: ""

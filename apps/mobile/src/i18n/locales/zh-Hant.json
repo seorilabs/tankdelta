@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp 範本",
+  "app.tagline": "離線優先的日常工具",
+  "home.primaryAction": "完成範例任務",
+  "home.rewardedAction": "觀看簡短廣告解鎖匯出功能",
+  "home.completedCount": "已完成任務：{{count}}",
+  "home.bonusUnlocked": "本次工作階段已解鎖額外匯出功能",
+  "home.settingsButton": "設定"
+}

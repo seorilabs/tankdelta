@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Outil quotidien hors ligne",
+  "home.primaryAction": "Terminer une tâche d'exemple",
+  "home.rewardedAction": "Regarder une courte pub pour débloquer l'export",
+  "home.completedCount": "Tâches terminées : {{count}}",
+  "home.bonusUnlocked": "Export bonus débloqué pour cette session",
+  "home.settingsButton": "Paramètres"
+}

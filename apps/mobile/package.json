@@ -1,0 +1,38 @@
+{
+  "name": "@seorilabs/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "prebuild:android": "expo prebuild --platform android --no-install",
+    "prebuild:ios": "expo prebuild --platform ios --no-install",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@seorilabs/app-core": "^0.1.0",
+    "@seorilabs/app-mobile-kit": "^0.1.0",
+    "@seorilabs/expo-release-plugin": "^0.1.0",
+    "@seorilabs/product-core": "workspace:*",
+    "expo": "~58.1.0",
+    "expo-build-properties": "~58.0.12",
+    "expo-file-system": "~58.0.15",
+    "expo-localization": "~58.0.5",
+    "expo-sharing": "~58.0.24",
+    "expo-splash-screen": "~58.0.15",
+    "expo-sqlite": "~58.0.18",
+    "expo-status-bar": "~58.0.5",
+    "expo-store-review": "~58.0.3",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-google-mobile-ads": "^17.4.0",
+    "react-native-safe-area-context": "~5.11.1"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "~58.0.14",
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

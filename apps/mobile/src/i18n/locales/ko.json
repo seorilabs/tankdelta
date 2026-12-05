@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp 스타터",
+  "app.tagline": "오프라인 우선 생활 도구",
+  "home.primaryAction": "예시 작업 완료하기",
+  "home.rewardedAction": "짧은 광고 보고 내보내기 열기",
+  "home.completedCount": "완료한 작업: {{count}}건",
+  "home.bonusUnlocked": "이번 세션에서 보너스 내보내기가 열렸습니다",
+  "home.settingsButton": "설정"
+}

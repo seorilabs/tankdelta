@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Expo / React Native generated native projects (CNG)
+apps/mobile/.expo/
+apps/mobile/android/
+apps/mobile/ios/
+apps/mobile/dist/
+apps/mobile/web-build/
+*.tsbuildinfo
+
+# Local env & secrets — NEVER commit to a public repo
+.env
+.env.local
+.env.*.local
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+*.pem
+key.properties
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+*credentials*.json
+
+# Build artifacts & OS files
+*.aab
+*.apk
+*.ipa
+*.xcarchive
+.DS_Store
+Thumbs.db
+coverage/
+tmp/

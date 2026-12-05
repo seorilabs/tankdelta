@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp スターター",
+  "app.tagline": "オフライン対応の毎日ツール",
+  "home.primaryAction": "サンプル作業を完了",
+  "home.rewardedAction": "短い広告を見て書き出しを解放",
+  "home.completedCount": "完了した作業: {{count}}件",
+  "home.bonusUnlocked": "このセッションのボーナス書き出しが有効になりました",
+  "home.settingsButton": "設定"
+}

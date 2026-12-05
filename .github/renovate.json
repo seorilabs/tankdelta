@@ -1,0 +1,33 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "timezone": "Asia/Seoul",
+  "labels": ["dependencies"],
+  "rangeStrategy": "bump",
+  "platformAutomerge": false,
+  "packageRules": [
+    {
+      "description": "Group and auto-merge @seorilabs foundation patch/minor updates after Static Checks pass",
+      "matchPackageNames": ["/^@seorilabs\\//"],
+      "groupName": "seorilabs app-foundation",
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "automergeType": "pr",
+      "automergeStrategy": "squash",
+      "schedule": ["at any time"]
+    },
+    {
+      "description": "Require manual review for @seorilabs major breaking updates",
+      "matchPackageNames": ["/^@seorilabs\\//"],
+      "groupName": "seorilabs app-foundation (major)",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    },
+    {
+      "description": "Batch non-Seorilabs dependency updates weekly without auto-merge",
+      "matchPackageNames": ["!/^@seorilabs\\//"],
+      "schedule": ["before 07:00 on Monday"],
+      "automerge": false
+    }
+  ]
+}

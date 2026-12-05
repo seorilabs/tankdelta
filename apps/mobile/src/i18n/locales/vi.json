@@ -1,0 +1,9 @@
+{
+  "app.title": "AdApp Starter",
+  "app.tagline": "Công cụ hằng ngày ngoại tuyến",
+  "home.primaryAction": "Hoàn thành tác vụ mẫu",
+  "home.rewardedAction": "Xem quảng cáo ngắn để mở khóa xuất dữ liệu",
+  "home.completedCount": "Tác vụ đã hoàn thành: {{count}}",
+  "home.bonusUnlocked": "Đã mở khóa xuất dữ liệu cho phiên này",
+  "home.settingsButton": "Cài đặt"
+}
