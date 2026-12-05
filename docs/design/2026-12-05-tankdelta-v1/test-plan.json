@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "level": "L3",
+  "baseline": null,
+  "changedFeatures": [
+    "tank-profile-and-units",
+    "nitrate-dilution-and-range-comparison",
+    "change-session-and-history",
+    "native-sqlite-and-recovery",
+    "startup-and-localization",
+    "admob-consent-and-history-banner"
+  ],
+  "environments": ["dev"],
+  "redesign": true,
+  "foundationRerun": true,
+  "floorOverrides": [],
+  "release": {
+    "markets": ["google-play"],
+    "until": "public",
+    "rollout": 1
+  }
+}
